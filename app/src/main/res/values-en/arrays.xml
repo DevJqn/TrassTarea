@@ -1,0 +1,27 @@
+<resources>
+    <!-- Font size -->
+    <string-array name="pref_fuente_entries">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+    <string-array name="pref_fuente_values">
+        <item>Pequeña</item>
+        <item>Mediana</item>
+        <item>Grande</item>
+    </string-array>
+
+    <!-- Sorting criteria -->
+    <string-array name="pref_criterio_entries">
+        <item>Alphabetical</item>
+        <item>Creation date</item>
+        <item>Days left</item>
+        <item>Progress</item>
+    </string-array>
+    <string-array name="pref_criterio_values">
+        <item>titulo</item>
+        <item>fecha</item>
+        <item>dias</item>
+        <item>progreso</item>
+    </string-array>
+</resources>

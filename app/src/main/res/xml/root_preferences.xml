@@ -1,0 +1,58 @@
+<PreferenceScreen
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    >
+
+    <PreferenceCategory
+        app:title="@string/pref_cat_visualizacion">
+
+        <SwitchPreferenceCompat
+            app:key="tema"
+            app:title="@string/pref_tema_titulo"
+            app:summaryOn="@string/pref_tema_claro"
+            app:summaryOff="@string/pref_tema_oscuro"
+            app:defaultValue="true" />
+
+        <ListPreference
+            app:key="fuente"
+            app:title="@string/pref_fuente_titulo"
+            app:defaultValue="2"
+            app:entries="@array/pref_fuente_entries"
+            app:entryValues="@array/pref_fuente_values"
+            app:summary="%s" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="@string/pref_cat_ordenacion">
+
+        <ListPreference
+            app:key="criterio"
+            app:title="@string/pref_criterio_titulo"
+            app:defaultValue="2"
+            app:entries="@array/pref_criterio_entries"
+            app:entryValues="@array/pref_criterio_values"
+            app:summary="%s" />
+
+        <SwitchPreferenceCompat
+            app:key="orden"
+            app:title="@string/pref_orden_titulo"
+            app:summaryOn="@string/pref_orden_asc"
+            app:summaryOff="@string/pref_orden_desc"
+            app:defaultValue="true" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="@string/pref_cat_almacenamiento">
+
+        <CheckBoxPreference
+            app:key="sd"
+            app:title="@string/pref_sd_titulo"
+            app:summary="@string/pref_sd_resumen"
+            app:defaultValue="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

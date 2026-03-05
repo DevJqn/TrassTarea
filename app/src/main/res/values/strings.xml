@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">TrassTarea</string>
+    <string name="app_lemma">Tus tareas, tu ritmo, tu éxito.</string>
+    <string name="start_button_text">EMPEZAR</string>
+    <string name="days_left">Quedan:</string>
+    <string name="save">Guardar</string>
+    <string name="go_back">Volver</string>
+    <string name="days">días</string>
+    <string name="description">Descripción</string>
+    <string name="default_date">dd/mm/aaaa</string>
+    <string name="no_tasks_left">No hay tareas disponibles</string>
+    <string name="create_task">Crear tarea</string>
+    <string name="edit_task">Editar tarea</string>
+    <string name="hint_title">Título</string>
+    <string name="hint_creation_date">Fecha de creación</string>
+    <string name="hint_end_date">Fecha de fin</string>
+    <string name="priority_task">Tarea prioritaria</string>
+    <string name="priority">Prioritarias</string>
+    <string name="next">Siguiente</string>
+    <string name="info_title">TrassTarea</string>
+    <string name="info_message">Centro: IES Trassierra\nAutor: Joaquín Pérez Chico\nAño: 2025</string>
+    <string name="accept">Aceptar</string>
+    <string name="add">Añadir</string>
+    <string name="about">Acerca de</string>
+    <string name="exit">Salir</string>
+    <string name="edit">Editar</string>
+    <string name="delete">Borrar</string>
+    <string name="status_not_started">No iniciada</string>
+    <string name="status_started">Iniciada</string>
+    <string name="status_in_progress">Avanzada</string>
+    <string name="status_almost_done">Casi finalizada</string>
+    <string name="status_done">Finalizada</string>
+    <string name="goodbye">Hasta pronto</string>
+    <string name="delete_task">Borrar tarea</string>
+    <string name="confirm_delete">¿Quieres borrar la tarea:</string>
+    <string name="cancel">Cancelar</string>
+    <string name="document">Documento</string>
+    <string name="image">Imagen</string>
+    <string name="audio">Audio</string>
+    <string name="video">Vídeo</string>
+
+    <string name="title_activity_preferencias">PreferenciasActivity</string>
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+    <!-- Categorías -->
+    <string name="pref_cat_visualizacion">Visualización</string>
+    <string name="pref_cat_ordenacion">Ordenación</string>
+    <string name="pref_cat_almacenamiento">Almacenamiento</string>
+
+    <!-- Tema -->
+    <string name="pref_tema_titulo">Tema</string>
+    <string name="pref_tema_claro">Claro</string>
+    <string name="pref_tema_oscuro">Oscuro</string>
+
+    <!-- Fuente -->
+    <string name="pref_fuente_titulo">Tamaño de letra</string>
+
+    <!-- Ordenación -->
+    <string name="pref_criterio_titulo">Criterio</string>
+    <string name="pref_orden_titulo">Orden</string>
+    <string name="pref_orden_asc">Ascendente</string>
+    <string name="pref_orden_desc">Descendente</string>
+
+    <!-- Almacenamiento -->
+    <string name="pref_sd_titulo">Almacenamiento en tarjeta SD</string>
+    <string name="pref_sd_resumen">Guardar archivos adjuntos en la tarjeta SD</string>
+    <string name="preferences">Preferencias</string>
+    <string name="stats">Estadísticas</string>
+    <string name="attached_files">Archivos adjuntos</string>
+    <string name="total_tasks">Total de tareas</string>
+    <string name="completed_tasks">Tareas completadas</string>
+    <string name="average_progress">Promedio de progreso</string>
+    <string name="average_days_to_goal">Promedio días hasta objetivo</string>
+    <!-- Para activity_descripcion y fragment_tarea_descripcion -->
+    <string name="archivos_adjuntos">Archivos adjuntos</string>
+    <string name="no_file">Sin archivo</string>
+
+    <!-- Para EstadisticasActivity -->
+    <string name="estadisticas_title">Estadísticas</string>
+    <string name="total_tareas">Total de tareas: %1$d</string>
+    <string name="tareas_completadas">Tareas completadas: %1$d</string>
+    <string name="promedio_progreso">Promedio de progreso: %1$d%%</string>
+    <string name="promedio_dias_objetivo">Promedio días hasta objetivo: %1$d</string>
+
+    <!-- Para CrearTareaActivity -->
+    <string name="archivo_guardado">Archivo guardado: %1$s</string>
+    <string name="error_guardar_archivo">Error al guardar el archivo</string>
+    <string name="selecciona_archivo">Selecciona un archivo</string>
+
+    <!-- Para EditarTareaActivity -->
+    <string name="file_selected">Archivo seleccionado: %1$s</string>
+    <string name="file_saved">Archivo guardado: %1$s</string>
+    <string name="error_saving_file">Error al guardar el archivo</string>
+    <string name="open_document_with">Abrir documento con</string>
+    <string name="no_app_available">No hay app disponible para abrir este documento</string>
+    <string name="couldnt_create_temp_file">No se pudo crear archivo temporal</string>
+    <string name="select_take_pic">Selecciona o toma una foto</string>
+    <string name="select_record_aud">Selecciona o graba audio</string>
+    <string name="select_record_vid">Selecciona o graba vídeo</string>
+    <string name="lol">Faltan campos obligatorios</string>
+    <string name="edit_ok">Se ha editado correctamente</string>
+    <string name="save_ok">Se ha guardado correctamente</string>
+    <string name="select_file">Selecciona un archivo</string>
+    <string name="file_saved1">Archivo guardado:</string>
+    <string name="save_not_ok">Error al guardar el archivo</string>
+    <string name="delete_not_ok">No se pudo eliminar el archivo</string>
+    <string name="delete_ok">Archivo eliminado correctamente</string>
+    <string name="no_file_to_delete">No hay archivo para eliminar</string>
+    <string name="image_1">Imagen</string>
+    <string name="video_1">Vídeo</string>
+    <string name="audio_1">Audio</string>
+    <string name="doc_1">Documento</string>
+    <string name="audio_playing">Reproduciendo audio...</string>
+    <string name="play_aud">Reproducir</string>
+    <string name="pause_aud">Pausar</string>
+    <string name="stop_aud">Parar</string>
+
+
+</resources>

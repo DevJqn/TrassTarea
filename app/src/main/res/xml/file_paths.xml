@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Carpeta interna de la app -->
+    <files-path
+        name="archivos_internos"
+        path="tareas_adjuntos/" />
+
+    <!-- Carpeta externa privada de la app (si usas SD) -->
+    <external-files-path
+        name="archivos_externos"
+        path="tareas_adjuntos/" />
+</paths>
